@@ -3,7 +3,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yeshwanth-kumar-h/)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Yeshwanth-Kumar-H)
 
-Big Data Analytics postgraduate student at **St. Joseph's University**, specializing in Business Intelligence, data modeling, and practical machine learning. I focus on translating complex transactional and operational data into clear, actionable business decisions.
+Big Data Analytics postgraduate student at **St. Joseph's University**, specializing in Business Intelligence, data pipelines, and machine learning. I focus on translating complex transactional and operational data into clear, actionable business decisions.
 
 ---
 
@@ -11,8 +11,9 @@ Big Data Analytics postgraduate student at **St. Joseph's University**, speciali
 
 * **Business Intelligence & Analytics**: Power BI, DAX, Data Modeling (Star Schema), MS Excel
 * **Languages & Querying**: Python, SQL
-* **Data Science & ML**: Pandas, NumPy, Scikit-Learn
-* **Cloud & Tools**: AWS, Docker, Git, GitHub
+* **Machine Learning & Deep Learning**: Scikit-Learn, PyTorch, TensorFlow, Pandas, NumPy
+* **Cloud & MLOps**: AWS, Docker, Kubernetes, Git, GitHub
+* **Data Pipelines**: ETL, Data Preprocessing & Validation
 
 ---
 
