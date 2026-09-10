@@ -1,5 +1,8 @@
 # Hi, I'm Yeshwanth Kumar H 👋
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yeshwanth-kumar-h/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Yeshwanth-Kumar-H)
+
 Big Data Analytics postgraduate student at **St. Joseph's University**, specializing in Business Intelligence, data modeling, and practical machine learning. I focus on translating complex transactional and operational data into clear, actionable business decisions.
 
 ---
@@ -26,5 +29,5 @@ An enterprise Power BI decision support system analyzing 7 months of operational
 ---
 
 ### 📫 Connect With Me
-* **LinkedIn**: [linkedin.com/in/](https://linkedin.com/in/)
+* **LinkedIn**: [linkedin.com/in/yeshwanth-kumar-h](https://www.linkedin.com/in/yeshwanth-kumar-h/)
 * **GitHub**: [github.com/Yeshwanth-Kumar-H](https://github.com/Yeshwanth-Kumar-H)
