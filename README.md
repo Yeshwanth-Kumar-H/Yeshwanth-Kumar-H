@@ -63,12 +63,12 @@ Big Data Analytics postgraduate student at **St. Joseph's University, Bengaluru*
 
 ---
 
-#### [🐾 PawKart — Retail Inventory & Order System](https://github.com/Yeshwanth-Kumar-H/PawKart)
-*Internship Project (ComedKares) | Team of 5*
-* Collaborated in a 5-member student team to develop a prototype retail inventory and order management system for independent pet stores.
-* Designed database schemas in **PostgreSQL** to track inventory items, orders, and customer records.
-* Explored predictive analytics for inventory replenishment and weekly stock alerts.
-* Co-authored a project research paper documenting the system design and evaluation.
+#### [🐾 PawKart — Retail Inventory & Order Management Prototype](https://github.com/Yeshwanth-Kumar-H/PawKart)
+*ComedKares Internship Project | Team of 5*
+* Collaborated in a 5-member student team to design a prototype inventory tracking and order management dashboard for independent pet retailers.
+* Created and structured synthetic retail datasets to simulate multi-store inventory counts, catalog items, and daily order transactions.
+* Prototyped the store owner web dashboard to display real-time stock levels, low-inventory alerts, and order details.
+* Co-authored a project research paper detailing the retail problem statement, system architecture, and simulation results.
 
 👉 **[View PawKart Repository](https://github.com/Yeshwanth-Kumar-H/PawKart)**
 
