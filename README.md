@@ -3,48 +3,50 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yeshwanth-kumar-h/)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Yeshwanth-Kumar-H)
 
-Big Data Analytics postgraduate student at **St. Joseph's University**, specializing in Business Intelligence, data pipelines, and machine learning. I focus on translating complex transactional and operational data into clear, actionable business insights.
+Big Data Analytics postgraduate student at **St. Joseph's University, Bengaluru**. I enjoy working with data pipelines, business intelligence dashboards, and applied machine learning to help make sense of operational and business data.
 
 ---
 
-### 🛠️ Skills & Technologies
+### 🛠️ Skills & Tools
 
-* **Machine Learning & AI**: Temporal Fusion Transformers (TFT), CatBoost, XGBoost, Scikit-Learn, PyTorch, SHAP (Explainable AI)
-* **Data Engineering & Streaming**: Apache Spark (PySpark), Apache Kafka, Delta Lake, Databricks Workflows
-* **Backend & Databases**: Python, FastAPI, PostgreSQL, Redis, SQL
-* **Business Intelligence & Analytics**: Power BI, DAX, Data Modeling (Star Schema), MS Excel
-* **Cloud & DevOps**: AWS (EC2, S3), Docker, Kubernetes, Git, GitHub
+* **Languages & Databases**: Python, SQL, PostgreSQL, Redis
+* **Data Engineering**: Apache Spark (PySpark), Apache Kafka, Delta Lake, Databricks
+* **Business Intelligence**: Power BI, DAX, Star Schema Modeling, Excel
+* **Machine Learning**: Scikit-Learn, CatBoost, Time-Series Forecasting, Pandas, NumPy
+* **Tools & Platforms**: AWS (EC2, S3), Git, GitHub, Docker, FastAPI
 
 ---
 
-### 📂 Featured Projects
+### 📂 Projects
 
-#### [🐾 PawKart — AI-Driven Retail Inventory & Replenishment Platform](https://github.com/Yeshwanth-Kumar-H/PawKart)
-*ComedKares Internship & Research Project (5-Member Team) — Core Backend & ML Lead (40+ Commits)*
-* Developed asynchronous **FastAPI** backend services with **PostgreSQL** (ACID ledgers) and **Redis** caching for real-time inventory synchronization.
-* Implemented multi-horizon time-series forecasting using **Temporal Fusion Transformers (TFT)**, achieving an **8.1% MAPE** and reducing stockouts by 83%.
-* Integrated **CatBoost** for customer analytics and **SHAP** for explainable AI decision support.
-* Co-authored an empirical research paper on specialty retail quick-commerce recognized by ComedKares and ERA Foundation India.
+#### [🐾 PawKart — Retail Inventory & Demand Forecasting Platform](https://github.com/Yeshwanth-Kumar-H/PawKart)
+*Internship Project (ComedKares) | Team of 5 (Core Contributor — Backend & ML)*
+* Built backend REST APIs using **FastAPI** to manage product listings, customer orders, and real-time inventory updates.
+* Used **PostgreSQL** for transaction data storage and **Redis** for in-memory caching of live stock levels.
+* Experimented with machine learning models (**Temporal Fusion Transformers** and **CatBoost**) to forecast weekly demand and identify items at risk of running out of stock.
+* Co-authored a project research paper documenting the system architecture and model performance.
 
 👉 **[View PawKart Repository](https://github.com/Yeshwanth-Kumar-H/PawKart)**
 
 ---
 
-#### [⚡ Real-Time Social Media Streaming Lakehouse (Kafka, Spark, Delta Lake)](https://github.com/Yeshwanth-Kumar-H/real-time-social-media-lakehouse)
-*Personal Streaming Data Engineering Project*
-* Ingested high-velocity social media posts through **Apache Kafka** across 3 partitions hosted on AWS EC2.
-* Implemented a **Delta Lake Medallion Architecture** (Bronze ➔ Silver ➔ Gold) on Databricks with PySpark Structured Streaming.
-* Built stateful deduplication with **event-time watermarking**, Dead-Letter Queue (DLQ) error handling, and automated 3-stage Lakeflow DAG execution.
+#### [⚡ Real-Time Social Media Streaming Pipeline](https://github.com/Yeshwanth-Kumar-H/real-time-social-media-lakehouse)
+*Hands-on Data Engineering Project*
+* Built an end-to-end streaming pipeline to ingest and process simulated election social media data in real time.
+* Streamed posts into **Apache Kafka** across 3 partitions hosted on an AWS EC2 instance.
+* Processed raw streams using **PySpark Structured Streaming** on Databricks, storing records into a Delta Lake Medallion architecture (Bronze, Silver, Gold).
+* Implemented event-time watermarking for deduplication, schema validation with error quarantine, and aggregated trending hashtags and user engagement.
 
 👉 **[View Streaming Lakehouse Project](https://github.com/Yeshwanth-Kumar-H/real-time-social-media-lakehouse)**
 
 ---
 
-#### [🍽️ Restaurant Sales & Operations Analytics (Power BI)](https://github.com/Yeshwanth-Kumar-H/Restaurant-Analytics-PowerBI)
-*Personal Business Intelligence & Analytics Project*
-* Designed a **Star Schema** data model connecting 36,000 order facts with customer, restaurant, menu, and calendar dimensions across 30 venues in 5 cities.
-* Authored **23 custom DAX measures** for KPIs including Revenue YTD, Average Order Value (AOV), completion rates, and partner commission tracking.
-* Analyzed practical operational patterns, including lunch/dinner rush hour distributions, top-earning menu categories, and city-level demand.
+#### [🍽️ Restaurant Sales & Operations Dashboard (Power BI)](https://github.com/Yeshwanth-Kumar-H/Restaurant-Analytics-PowerBI)
+*Business Intelligence Project*
+* Created an interactive 5-page Power BI dashboard analyzing ~36,000 restaurant orders across 30 partner locations.
+* Designed a **Star Schema** data model in Power BI connecting sales facts with customer, restaurant, menu, and calendar tables.
+* Wrote custom **DAX measures** for key metrics such as Total Revenue, Average Order Value (AOV), order completion rate, and venue commission.
+* Built visualizations to identify monthly revenue trends, peak lunch/dinner rush hours, and top-selling menu items.
 
 👉 **[View Power BI Project](https://github.com/Yeshwanth-Kumar-H/Restaurant-Analytics-PowerBI)**
 
