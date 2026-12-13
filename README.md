@@ -41,21 +41,19 @@ I'm an **MSc Big Data Analytics** student at **St. Joseph's University, Bengalur
 
 #### [⚡ Real-Time Social Media Streaming Pipeline](https://github.com/Yeshwanth-Kumar-H/real-time-social-media-lakehouse)
 *MSc Data Engineering Project*
-* Built a practice streaming pipeline to collect and analyze simulated election social media posts in real time.
-* Sent simulated JSON posts into **Apache Kafka** running inside Docker and Kubernetes (Minikube) on an **AWS EC2** instance.
-* Read the live stream using **PySpark Structured Streaming** on Databricks and organized data into three Delta tables (**Bronze**, **Silver**, and **Gold**).
-* Practiced deduplication, filtering out broken JSON records, and building a live Databricks dashboard for top hashtags and active users.
+* **The Problem:** Batch processing waits until data is saved before analyzing it, which misses fast-moving trends while events are happening.
+* **Approach:** Built a live streaming pipeline sending simulated election JSON posts into **Apache Kafka** (Docker & Minikube on **AWS EC2**), then reading and processing them in **PySpark Structured Streaming** on **Databricks** across **Bronze, Silver, and Gold** Delta tables.
+* **Result / Solution:** Processed **640,000+ simulated posts**, removed duplicates with a 10-minute watermark, separated broken JSON records, and built a live Databricks SQL dashboard tracking `#halalan2025` and top users.
 
 👉 **[View Streaming Pipeline Project](https://github.com/Yeshwanth-Kumar-H/real-time-social-media-lakehouse)**
 
 ---
 
 #### [🍽️ Restaurant Sales & Operations Dashboard (Power BI)](https://github.com/Yeshwanth-Kumar-H/Restaurant-Analytics-PowerBI)
-*Business Intelligence Project*
-* Built a 5-page Power BI report analyzing ~36,000 restaurant orders across 30 partner locations.
-* Cleaned data in Power Query and connected fact and dimension tables using a **Star Schema** data model.
-* Wrote **DAX** measures for Total Revenue, Average Order Value (AOV), order completion rate, and commission.
-* Created visuals to spot busy lunch/dinner rush hours, top cities, and popular menu categories.
+*MSc Business Intelligence Project*
+* **The Problem:** Raw restaurant order tables (~36,000 orders across 30 partner venues) make it hard to spot peak order hours, top cuisines, or high-performing cities quickly.
+* **Approach:** Cleaned the data in **Power Query**, connected fact and dimension tables using a **Star Schema**, and wrote **DAX** measures for Total Revenue, Average Order Value, completion rate, and commission.
+* **Result / Solution:** Built an interactive 5-page Power BI report showing peak lunch/dinner rush hours (11 AM–1 PM & 7 PM–9 PM), top-performing cities (>50% of orders in two hubs), and top dietary categories.
 
 👉 **[View Power BI Project](https://github.com/Yeshwanth-Kumar-H/Restaurant-Analytics-PowerBI)**
 
@@ -63,10 +61,9 @@ I'm an **MSc Big Data Analytics** student at **St. Joseph's University, Bengalur
 
 #### [🏠 Predicting Customer Conversion in Real Estate](https://github.com/Yeshwanth-Kumar-H/Statistical-Analysis-of-Customer-Conversion-in-realestate)
 *1st Semester MSc Statistics Project*
-* Analyzed **2,066 customer walk-in records** (24.2% overall conversion rate) to understand which leads are most likely to buy a property.
-* Compared conversion rates across lead sources, age groups, and budgets—finding that **Referrals (63.6%)** and **higher budgets > ₹2.5 Cr (38.2%)** converted the most.
-* Checked results with **Chi-Square**, **t-test**, and **ANOVA** tests (`p < 0.05` for Lead Source and Budget) along with budget correlation (`r = 0.16`).
-* Built summary charts in Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`) to share simple findings for sales teams.
+* **The Problem:** Real estate sales teams spend equal time on all walk-in customers without knowing which leads are most likely to actually buy.
+* **Approach:** Cleaned **2,066 walk-in records** in Python (`pandas`, `numpy`), calculated segment conversion rates, and ran **Chi-Square**, **t-test**, **ANOVA**, and correlation checks (`scipy`).
+* **Result / Solution:** Showed that **Referrals (63.6%)** and **budgets > ₹2.5 Cr (38.2%)** convert significantly higher (`p < 0.05`; budget correlation `r = 0.16`), summarized in Python charts for sales lead prioritization.
 
 👉 **[View Real Estate Project](https://github.com/Yeshwanth-Kumar-H/Statistical-Analysis-of-Customer-Conversion-in-realestate)**
 
@@ -74,10 +71,9 @@ I'm an **MSc Big Data Analytics** student at **St. Joseph's University, Bengalur
 
 #### [🐾 PawKart — Retail Inventory & Order Management Prototype](https://github.com/Yeshwanth-Kumar-H/PawKart)
 *ComedKares Internship Project | Team of 5*
-* Worked in a 5-member student team to build a prototype inventory tracking and order dashboard for small pet stores.
-* Created sample retail datasets for store stock, products, and daily orders.
-* Helped build the store owner dashboard prototype showing stock levels and low-inventory alerts.
-* Co-authored a student project paper summarizing the problem, design, and test results.
+* **The Problem:** Small independent pet stores often track inventory and daily orders manually, leading to stockouts or missed orders.
+* **Approach:** Worked in a 5-member student team to create sample multi-store retail datasets, prototype a store-owner web dashboard, and co-author a project report.
+* **Result / Solution:** Delivered a working prototype dashboard showing real-time stock levels, low-inventory alerts, and daily order summaries.
 
 👉 **[View PawKart Repository](https://github.com/Yeshwanth-Kumar-H/PawKart)**
 
