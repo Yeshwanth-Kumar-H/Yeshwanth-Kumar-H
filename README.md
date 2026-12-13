@@ -3,7 +3,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yeshwanth-kumar-h/)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Yeshwanth-Kumar-H)
 
-I'm an **MSc Big Data Analytics** student at **St. Joseph's University, Bengaluru**. I enjoy learning data tools hands-on and building academic projects using Python, SQL, Power BI, and cloud streaming pipelines.
+I'm an **MSc Big Data Analytics** student at **St. Joseph's University, Bengaluru**. I enjoy learning data tools hands-on and building projects using Python, SQL, Power BI, and cloud streaming pipelines.
 
 ---
 
