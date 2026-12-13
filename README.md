@@ -59,7 +59,7 @@ I'm an **MSc Big Data Analytics** student at **St. Joseph's University, Bengalur
 ---
 
 #### [🏠 Predicting Customer Conversion in Real Estate](https://github.com/Yeshwanth-Kumar-H/Statistical-Analysis-of-Customer-Conversion-in-realestate)
-*1st Semester MSc Statistics Project*
+*MSc Statistical Analysis Project*
 * **The Problem:** Real estate sales teams spend equal time on all walk-in customers without knowing which leads are most likely to actually buy.
 * **Approach:** Cleaned **2,066 walk-in records** in Python (`pandas`, `numpy`), calculated segment conversion rates, and ran **Chi-Square**, **t-test**, **ANOVA**, and correlation checks (`scipy`).
 * **Result:** Showed that **Referrals (63.6%)** and **budgets > ₹2.5 Cr (38.2%)** convert significantly higher (`p < 0.05`; budget correlation `r = 0.16`), summarized in Python charts for sales lead prioritization.
