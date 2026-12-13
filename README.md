@@ -43,7 +43,7 @@ I'm an **MSc Big Data Analytics** student at **St. Joseph's University, Bengalur
 *MSc Data Engineering Project*
 * **The Problem:** Batch processing waits until data is saved before analyzing it, which misses fast-moving trends while events are happening.
 * **Approach:** Built a live streaming pipeline sending simulated election JSON posts into **Apache Kafka** (Docker & Minikube on **AWS EC2**), then reading and processing them in **PySpark Structured Streaming** on **Databricks** across **Bronze, Silver, and Gold** Delta tables.
-* **Result / Solution:** Processed **640,000+ simulated posts**, removed duplicates with a 10-minute watermark, separated broken JSON records, and built a live Databricks SQL dashboard tracking `#halalan2025` and top users.
+* **Result:** Processed **640,000+ simulated posts**, removed duplicates with a 10-minute watermark, separated broken JSON records, and built a live Databricks SQL dashboard tracking `#halalan2025` and top users.
 
 👉 **[View Streaming Pipeline Project](https://github.com/Yeshwanth-Kumar-H/real-time-social-media-lakehouse)**
 
@@ -53,7 +53,7 @@ I'm an **MSc Big Data Analytics** student at **St. Joseph's University, Bengalur
 *MSc Business Intelligence Project*
 * **The Problem:** Raw restaurant order tables (~36,000 orders across 30 partner venues) make it hard to spot peak order hours, top cuisines, or high-performing cities quickly.
 * **Approach:** Cleaned the data in **Power Query**, connected fact and dimension tables using a **Star Schema**, and wrote **DAX** measures for Total Revenue, Average Order Value, completion rate, and commission.
-* **Result / Solution:** Built an interactive 5-page Power BI report showing peak lunch/dinner rush hours (11 AM–1 PM & 7 PM–9 PM), top-performing cities (>50% of orders in two hubs), and top dietary categories.
+* **Result:** Built an interactive 5-page Power BI report showing peak lunch/dinner rush hours (11 AM–1 PM & 7 PM–9 PM), top-performing cities (>50% of orders in two hubs), and top dietary categories.
 
 👉 **[View Power BI Project](https://github.com/Yeshwanth-Kumar-H/Restaurant-Analytics-PowerBI)**
 
@@ -63,7 +63,7 @@ I'm an **MSc Big Data Analytics** student at **St. Joseph's University, Bengalur
 *1st Semester MSc Statistics Project*
 * **The Problem:** Real estate sales teams spend equal time on all walk-in customers without knowing which leads are most likely to actually buy.
 * **Approach:** Cleaned **2,066 walk-in records** in Python (`pandas`, `numpy`), calculated segment conversion rates, and ran **Chi-Square**, **t-test**, **ANOVA**, and correlation checks (`scipy`).
-* **Result / Solution:** Showed that **Referrals (63.6%)** and **budgets > ₹2.5 Cr (38.2%)** convert significantly higher (`p < 0.05`; budget correlation `r = 0.16`), summarized in Python charts for sales lead prioritization.
+* **Result:** Showed that **Referrals (63.6%)** and **budgets > ₹2.5 Cr (38.2%)** convert significantly higher (`p < 0.05`; budget correlation `r = 0.16`), summarized in Python charts for sales lead prioritization.
 
 👉 **[View Real Estate Project](https://github.com/Yeshwanth-Kumar-H/Statistical-Analysis-of-Customer-Conversion-in-realestate)**
 
@@ -73,7 +73,7 @@ I'm an **MSc Big Data Analytics** student at **St. Joseph's University, Bengalur
 *ComedKares Internship Project | Team of 5*
 * **The Problem:** Small independent pet stores often track inventory and daily orders manually, leading to stockouts or missed orders.
 * **Approach:** Worked in a 5-member student team to create sample multi-store retail datasets, prototype a store-owner web dashboard, and co-author a project report.
-* **Result / Solution:** Delivered a working prototype dashboard showing real-time stock levels, low-inventory alerts, and daily order summaries.
+* **Solution:** Delivered a working prototype dashboard showing real-time stock levels, low-inventory alerts, and daily order summaries.
 
 👉 **[View PawKart Repository](https://github.com/Yeshwanth-Kumar-H/PawKart)**
 
