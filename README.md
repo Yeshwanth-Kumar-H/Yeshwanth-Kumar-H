@@ -34,6 +34,7 @@ Big Data Analytics postgraduate student at **St. Joseph's University, Bengaluru*
 **Cloud & Version Control**  
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -60,6 +61,17 @@ Big Data Analytics postgraduate student at **St. Joseph's University, Bengaluru*
 * Built visualizations to identify monthly revenue trends, peak lunch/dinner rush hours, and top-selling menu items.
 
 👉 **[View Power BI Project](https://github.com/Yeshwanth-Kumar-H/Restaurant-Analytics-PowerBI)**
+
+---
+
+#### [🏠 Predicting Customer Conversion in Real Estate](https://github.com/Yeshwanth-Kumar-H/Statistical-Analysis-of-Customer-Conversion-in-realestate)
+*Statistical Analysis & Decision Science Project*
+* Analyzed **2,066 customer walk-in records** across 42 attributes (24.2% baseline conversion rate) to optimize sales resource allocation.
+* Computed conditional conversion probabilities across lead sources, age brackets, and budgets (**63.6% referral conversion**, **38.2% high-budget conversion**).
+* Validated drivers using **Chi-Square**, **t-test**, and **ANOVA** hypothesis tests (`p < 0.05` on Lead Source and Budget; correlation `r = 0.16`).
+* Built statistical dashboards in Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`) with actionable CRM lead-prioritization recommendations.
+
+👉 **[View Real Estate Analytics Project](https://github.com/Yeshwanth-Kumar-H/Statistical-Analysis-of-Customer-Conversion-in-realestate)**
 
 ---
 
