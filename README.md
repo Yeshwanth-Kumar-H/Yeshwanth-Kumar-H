@@ -3,7 +3,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yeshwanth-kumar-h/)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Yeshwanth-Kumar-H)
 
-Big Data Analytics postgraduate student at **St. Joseph's University, Bengaluru**. I focus on real-time data engineering pipelines, business intelligence dashboards, and data analytics to translate operational data into clear business insights.
+Big Data Analytics postgraduate student at **St. Joseph's University, Bengaluru**. I enjoy learning and building hands-on projects in Python, SQL, Power BI, and data engineering.
 
 ---
 
@@ -65,13 +65,13 @@ Big Data Analytics postgraduate student at **St. Joseph's University, Bengaluru*
 ---
 
 #### [🏠 Predicting Customer Conversion in Real Estate](https://github.com/Yeshwanth-Kumar-H/Statistical-Analysis-of-Customer-Conversion-in-realestate)
-*Statistical Analysis & Decision Science Project*
-* Analyzed **2,066 customer walk-in records** across 42 attributes (24.2% baseline conversion rate) to optimize sales resource allocation.
-* Computed conditional conversion probabilities across lead sources, age brackets, and budgets (**63.6% referral conversion**, **38.2% high-budget conversion**).
-* Validated drivers using **Chi-Square**, **t-test**, and **ANOVA** hypothesis tests (`p < 0.05` on Lead Source and Budget; correlation `r = 0.16`).
-* Built statistical dashboards in Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`) with actionable CRM lead-prioritization recommendations.
+*1st Semester MSc Statistics Project*
+* Analyzed **2,066 customer walk-in records** (24.2% overall conversion rate) to understand which leads are most likely to buy a property.
+* Compared conversion rates across lead sources, age groups, and budgets—finding that **Referrals (63.6%)** and **higher budgets > ₹2.5 Cr (38.2%)** converted the most.
+* Checked results with **Chi-Square**, **t-test**, and **ANOVA** tests (`p < 0.05` for Lead Source and Budget) along with budget correlation (`r = 0.16`).
+* Built summary charts in Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`) to share simple findings for sales teams.
 
-👉 **[View Real Estate Analytics Project](https://github.com/Yeshwanth-Kumar-H/Statistical-Analysis-of-Customer-Conversion-in-realestate)**
+👉 **[View Real Estate Project](https://github.com/Yeshwanth-Kumar-H/Statistical-Analysis-of-Customer-Conversion-in-realestate)**
 
 ---
 
